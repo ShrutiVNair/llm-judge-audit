@@ -1,0 +1,6 @@
+synthetic-task-a
+synthetic-task-b
+synthetic-task-c
+synthetic-task-d
+synthetic-task-e
+synthetic-task-f

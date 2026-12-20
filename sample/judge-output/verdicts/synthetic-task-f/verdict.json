@@ -1,0 +1,15 @@
+{
+ "dry_run": false,
+ "verdict": "SHIP",
+ "reasons": [],
+ "dimensions_failing": [],
+ "findings": [
+  {
+   "id": "I1",
+   "severity": "minor",
+   "dimension": "instruction_quality",
+   "title": "Timer sentence is not the standard wording"
+  }
+ ],
+ "summary": "Synthetic example."
+}

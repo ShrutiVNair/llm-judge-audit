@@ -1,0 +1,13 @@
+{
+ "reward": 0.05,
+ "category": "TN",
+ "subcategory": "environment_misread",
+ "secondary_patterns": [],
+ "confidence": 0.8,
+ "signal_summary": {
+  "adjusted_reward": 0.05,
+  "would_flip": false
+ },
+ "task_or_env_issue": null,
+ "reasoning": "The agent wrote its output to the wrong folder for half the run."
+}

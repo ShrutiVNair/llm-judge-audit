@@ -1,0 +1,13 @@
+{
+ "reward": 0.41,
+ "category": "TN",
+ "subcategory": "below_threshold_progress",
+ "secondary_patterns": [],
+ "confidence": 0.8,
+ "signal_summary": {
+  "adjusted_reward": 0.41,
+  "would_flip": false
+ },
+ "task_or_env_issue": null,
+ "reasoning": "The agent built most of the parser but skipped the error paths. Hidden cases with malformed input all failed."
+}

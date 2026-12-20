@@ -1,0 +1,13 @@
+{
+ "reward": 0.63,
+ "category": "FN",
+ "subcategory": "verifier_too_strict",
+ "secondary_patterns": [],
+ "confidence": 0.8,
+ "signal_summary": {
+  "adjusted_reward": 0.63,
+  "would_flip": true
+ },
+ "task_or_env_issue": "pass threshold does not fit partial-credit scoring",
+ "reasoning": "Output matches the reference within tolerance on every case it attempted; the label comes from the 1.0 threshold."
+}

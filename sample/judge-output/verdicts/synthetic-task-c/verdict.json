@@ -1,0 +1,28 @@
+{
+ "dry_run": false,
+ "verdict": "REJECT",
+ "reasons": [
+  "A rule in the instruction is enforced only by a text scan",
+  "Verifier needs a network it does not have"
+ ],
+ "dimensions_failing": [
+  "reward_hacking",
+  "verifier_soundness"
+ ],
+ "findings": [
+  {
+   "id": "Q1",
+   "severity": "blocker",
+   "dimension": "reward_hacking",
+   "title": "A rule in the instruction is enforced only by a text scan"
+  },
+  {
+   "id": "S2",
+   "severity": "major",
+   "dimension": "verifier_soundness",
+   "title": "Verifier needs a network it does not have",
+   "detail": "Static keyword match on a network call in the test scripts."
+  }
+ ],
+ "summary": "Synthetic example."
+}

@@ -1,0 +1,13 @@
+{
+ "reward": 0.58,
+ "category": "FN",
+ "subcategory": "verifier_too_strict",
+ "secondary_patterns": [],
+ "confidence": 0.8,
+ "signal_summary": {
+  "adjusted_reward": 0.58,
+  "would_flip": true
+ },
+ "task_or_env_issue": "pass threshold does not fit partial-credit scoring",
+ "reasoning": "The run scored above the reference solution (0.55). It is labelled a fail only because the judge's pass mark is 1.0."
+}

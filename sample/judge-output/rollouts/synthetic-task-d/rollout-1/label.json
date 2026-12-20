@@ -1,0 +1,13 @@
+{
+ "reward": 0.47,
+ "category": "TN",
+ "subcategory": "below_threshold_progress",
+ "secondary_patterns": [],
+ "confidence": 0.8,
+ "signal_summary": {
+  "adjusted_reward": 0.47,
+  "would_flip": false
+ },
+ "task_or_env_issue": null,
+ "reasoning": "Steady progress on the visible examples; the hidden set exercises a mode the agent never implemented."
+}

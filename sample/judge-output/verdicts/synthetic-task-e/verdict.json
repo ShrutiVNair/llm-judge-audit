@@ -1,0 +1,27 @@
+{
+ "dry_run": false,
+ "verdict": "REPAIR",
+ "reasons": [
+  "Verifier needs a network it does not have",
+  "Reward depends on grader machine load"
+ ],
+ "dimensions_failing": [
+  "verifier_soundness"
+ ],
+ "findings": [
+  {
+   "id": "S2",
+   "severity": "major",
+   "dimension": "verifier_soundness",
+   "title": "Verifier needs a network it does not have",
+   "detail": "Static keyword match on a network call in the test scripts."
+  },
+  {
+   "id": "Q2",
+   "severity": "major",
+   "dimension": "verifier_soundness",
+   "title": "Reward depends on grader machine load"
+  }
+ ],
+ "summary": "Synthetic example."
+}

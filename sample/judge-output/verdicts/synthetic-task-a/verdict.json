@@ -1,0 +1,20 @@
+{
+ "dry_run": false,
+ "verdict": "REPAIR",
+ "reasons": [
+  "Verifier needs a network it does not have"
+ ],
+ "dimensions_failing": [
+  "verifier_soundness"
+ ],
+ "findings": [
+  {
+   "id": "S2",
+   "severity": "major",
+   "dimension": "verifier_soundness",
+   "title": "Verifier needs a network it does not have",
+   "detail": "Static keyword match on a network call in the test scripts."
+  }
+ ],
+ "summary": "Synthetic example."
+}

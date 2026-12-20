@@ -1,0 +1,28 @@
+{
+ "dry_run": false,
+ "verdict": "REPAIR",
+ "reasons": [
+  "Verifier needs a network it does not have",
+  "An instruction requirement is not checked by any test"
+ ],
+ "dimensions_failing": [
+  "alignment",
+  "verifier_soundness"
+ ],
+ "findings": [
+  {
+   "id": "S2",
+   "severity": "major",
+   "dimension": "verifier_soundness",
+   "title": "Verifier needs a network it does not have",
+   "detail": "Static keyword match on a network call in the test scripts."
+  },
+  {
+   "id": "A1",
+   "severity": "major",
+   "dimension": "alignment",
+   "title": "An instruction requirement is not checked by any test"
+  }
+ ],
+ "summary": "Synthetic example."
+}

@@ -1,0 +1,13 @@
+{
+ "reward": 0.22,
+ "category": "TN",
+ "subcategory": "gave_up_early",
+ "secondary_patterns": [],
+ "confidence": 0.8,
+ "signal_summary": {
+  "adjusted_reward": 0.22,
+  "would_flip": false
+ },
+ "task_or_env_issue": null,
+ "reasoning": "The agent stopped after the first build passed and did not run the provided self-check."
+}
