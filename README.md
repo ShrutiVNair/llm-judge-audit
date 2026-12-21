@@ -132,3 +132,7 @@ cat judge-ws/logs/progress.txt     # the budget cap stops new tasks after four
 To use a real judge, set `JUDGE_CMD` to its command line with `{task}` and `{out}` placeholders. The judge reads its own token from its own env file. These scripts never read or print credentials.
 
 All data in `sample/` is synthetic.
+
+---
+
+By [Shruti Vinod Nair](https://github.com/ShrutiVNair) · Portfolio: [shrutivnair.vercel.app](https://shrutivnair.vercel.app) · [LinkedIn](https://www.linkedin.com/in/shrutivnair/)
